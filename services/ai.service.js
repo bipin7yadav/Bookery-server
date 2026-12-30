@@ -3,7 +3,7 @@ const GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models
 const getApiKey = () => (process.env.GEMINI_API_KEY || "").trim();
 const getChatModel = () => (process.env.GEMINI_MODEL || "gemini-2.5-flash").trim();
 const getEmbeddingModel = () =>
-	(process.env.GEMINI_EMBEDDING_MODEL || "text-embedding-004").trim();
+	(process.env.GEMINI_EMBEDDING_MODEL || "gemini-embedding-001").trim();
 
 const hasAiKey = () => Boolean(getApiKey());
 

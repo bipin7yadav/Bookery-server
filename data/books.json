@@ -1,0 +1,2271 @@
+{
+  "generatedAt": "2026-12-30T08:54:32.071Z",
+  "categories": [
+    {
+      "categoryName": "Fiction",
+      "description": "Contemporary stories, literary gems, and unforgettable characters.",
+      "categoryImage": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Non-Fiction",
+      "description": "Real-world insights on habits, history, science, and personal growth.",
+      "categoryImage": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Romance",
+      "description": "Heartwarming love stories, witty banter, and second-chance escapes.",
+      "categoryImage": "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Classics",
+      "description": "Timeless masterpieces that shaped literature across generations.",
+      "categoryImage": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Fantasy",
+      "description": "Epic realms, intricate magic systems, and mythical adventures.",
+      "categoryImage": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Mystery",
+      "description": "Clever whodunits, small-town secrets, and slow-burn investigations.",
+      "categoryImage": "https://images.unsplash.com/photo-1505682634904-d7c8d95cdc50?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "categoryName": "Thriller",
+      "description": "Fast-paced suspense, psychological twists, and edge-of-your-seat plots.",
+      "categoryImage": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "uplifting",
+        "philosophical",
+        "second chances"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 20,
+      "totalRatings": 1840,
+      "totalStars": 4.5,
+      "pageCount": 304,
+      "publishedYear": 2020,
+      "description": "Between life and death lies a library where every book lets Nora Seed live a different version of her life and discover what truly matters.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10313767-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "A Man Called Ove",
+      "author": "Fredrik Backman",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "heartwarming",
+        "humorous",
+        "found family"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 15,
+      "totalRatings": 2150,
+      "totalStars": 4.7,
+      "pageCount": 337,
+      "publishedYear": 2012,
+      "description": "Ove is the neighborhood's grumpiest stickler for rules until a lively young family moves in next door and turns his solitary world upside down.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15524161-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "emotional",
+        "friendship",
+        "redemption"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 550,
+      "discountPercent": 18,
+      "totalRatings": 3420,
+      "totalStars": 4.8,
+      "pageCount": 371,
+      "publishedYear": 2003,
+      "description": "An unforgettable story of friendship, betrayal, and redemption set against the shifting history of Afghanistan.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14846827-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Before the Coffee Gets Cold",
+      "author": "Toshikazu Kawaguchi",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "cozy",
+        "time travel",
+        "japanese"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 699,
+      "discountPercent": 20,
+      "totalRatings": 1290,
+      "totalStars": 4.2,
+      "pageCount": 272,
+      "publishedYear": 2015,
+      "description": "Inside a hidden Tokyo café, visitors can travel back in time—as long as they return before their coffee goes cold.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10138333-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genres": [
+        "Fiction",
+        "Classics"
+      ],
+      "tags": [
+        "inspirational",
+        "short",
+        "journey"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 20,
+      "totalRatings": 4680,
+      "totalStars": 4.5,
+      "pageCount": 208,
+      "publishedYear": 1988,
+      "description": "A young Andalusian shepherd travels across the desert in search of treasure, learning to listen to his heart along the way.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11556106-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "A Thousand Splendid Suns",
+      "author": "Khaled Hosseini",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "emotional",
+        "resilience",
+        "historical"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 15,
+      "totalRatings": 2870,
+      "totalStars": 4.8,
+      "pageCount": 384,
+      "publishedYear": 2007,
+      "description": "Two women from different generations form an unbreakable bond amid decades of turmoil in Kabul.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8579790-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Book Thief",
+      "author": "Markus Zusak",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "historical",
+        "moving",
+        "wartime"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 3640,
+      "totalStars": 4.7,
+      "pageCount": 552,
+      "publishedYear": 2005,
+      "description": "Narrated by Death, this extraordinary novel follows Liesel, a foster girl in Nazi Germany who discovers the power of stolen books.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15267110-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Life of Pi",
+      "author": "Yann Martel",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "adventure",
+        "philosophical",
+        "survival"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 18,
+      "totalRatings": 2490,
+      "totalStars": 4.5,
+      "pageCount": 319,
+      "publishedYear": 2001,
+      "description": "After a shipwreck in the Pacific, teenager Pi Patel survives 227 days on a lifeboat with a Bengal tiger named Richard Parker.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12840573-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Norwegian Wood",
+      "author": "Haruki Murakami",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "nostalgic",
+        "melancholic",
+        "japanese"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 15,
+      "totalRatings": 1950,
+      "totalStars": 4.3,
+      "pageCount": 296,
+      "publishedYear": 1987,
+      "description": "Toru Watanabe looks back on his turbulent college years in 1960s Tokyo, torn between two starkly different women.",
+      "coverImg": "https://covers.openlibrary.org/b/id/13613167-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Kafka on the Shore",
+      "author": "Haruki Murakami",
+      "genres": [
+        "Fiction",
+        "Fantasy"
+      ],
+      "tags": [
+        "surreal",
+        "atmospheric",
+        "japanese"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 1730,
+      "totalStars": 4.4,
+      "pageCount": 467,
+      "publishedYear": 2002,
+      "description": "Two intertwined odysseys—a runaway teenager and an aging man who speaks to cats—converge in a dreamlike Japanese town.",
+      "coverImg": "https://covers.openlibrary.org/b/id/4982600-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Lessons in Chemistry",
+      "author": "Bonnie Garmus",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "witty",
+        "empowering",
+        "historical"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 749,
+      "discountPercent": 20,
+      "totalRatings": 2090,
+      "totalStars": 4.6,
+      "pageCount": 400,
+      "publishedYear": 2022,
+      "description": "In 1960s California, brilliant chemist Elizabeth Zott accidentally becomes the star of a wildly unconventional TV cooking show.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12725772-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Where the Crawdads Sing",
+      "author": "Delia Owens",
+      "genres": [
+        "Fiction",
+        "Mystery"
+      ],
+      "tags": [
+        "atmospheric",
+        "nature",
+        "coming of age"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 18,
+      "totalRatings": 3210,
+      "totalStars": 4.5,
+      "pageCount": 384,
+      "publishedYear": 2018,
+      "description": "Growing up isolated in the North Carolina marsh, Kya Clark becomes the prime suspect when a local town star is found dead.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8362947-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Seven Husbands of Evelyn Hugo",
+      "author": "Taylor Jenkins Reid",
+      "genres": [
+        "Fiction",
+        "Romance"
+      ],
+      "tags": [
+        "glamorous",
+        "hollywood",
+        "emotional"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 579,
+      "discountPercent": 20,
+      "totalRatings": 2980,
+      "totalStars": 4.7,
+      "pageCount": 400,
+      "publishedYear": 2017,
+      "description": "Reclusive film icon Evelyn Hugo chooses an unknown journalist to finally tell the scandalous truth about her seven marriages.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8354226-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Pachinko",
+      "author": "Min Jin Lee",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "epic",
+        "family saga",
+        "historical"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 799,
+      "discountPercent": 22,
+      "totalRatings": 1620,
+      "totalStars": 4.6,
+      "pageCount": 490,
+      "publishedYear": 2017,
+      "description": "Spanning four generations, this sweeping saga follows a Korean immigrant family striving to survive and thrive in 20th-century Japan.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8044605-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "thoughtful",
+        "gentle"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 699,
+      "discountPercent": 15,
+      "totalRatings": 1140,
+      "totalStars": 4.2,
+      "pageCount": 303,
+      "publishedYear": 2021,
+      "description": "An Artificial Friend named Klara watches the world from a store window, longing to be chosen and hoping to understand human love.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10648686-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "habits",
+        "productivity",
+        "self-improvement"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 799,
+      "discountPercent": 25,
+      "totalRatings": 4820,
+      "totalStars": 4.8,
+      "pageCount": 320,
+      "publishedYear": 2018,
+      "description": "A practical framework showing how tiny daily changes compound into remarkable results—and how to build lasting habits.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12539702-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "focus",
+        "career",
+        "productivity"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 15,
+      "totalRatings": 1930,
+      "totalStars": 4.5,
+      "pageCount": 296,
+      "publishedYear": 2016,
+      "description": "Rules for focused success in a distracted world—how cultivating uninterrupted concentration unlocks rare and valuable skills.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7988607-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "history",
+        "science",
+        "big ideas"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 999,
+      "discountPercent": 22,
+      "totalRatings": 3890,
+      "totalStars": 4.7,
+      "pageCount": 464,
+      "publishedYear": 2014,
+      "description": "A sweeping journey through how Homo sapiens evolved from ancient foragers to builders of empires, economies, and AI.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8634250-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "finance",
+        "investing",
+        "behavior"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 3110,
+      "totalStars": 4.6,
+      "pageCount": 256,
+      "publishedYear": 2020,
+      "description": "Nineteen short stories exploring the surprising ways people think about money, risk, and long-term wealth.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15218642-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Ikigai",
+      "author": "Hector Garcia",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "mindfulness",
+        "japanese",
+        "purpose"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 550,
+      "discountPercent": 20,
+      "totalRatings": 2890,
+      "totalStars": 4.5,
+      "pageCount": 208,
+      "publishedYear": 2016,
+      "description": "Lessons from Okinawa's longest-living residents on discovering your purpose and finding joy in simple daily routines.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11300391-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "psychology",
+        "decision making",
+        "science"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 749,
+      "discountPercent": 20,
+      "totalRatings": 2670,
+      "totalStars": 4.6,
+      "pageCount": 499,
+      "publishedYear": 2011,
+      "description": "Nobel laureate Daniel Kahneman unveils the two systems driving how we think, judge risk, and make everyday decisions.",
+      "coverImg": "https://covers.openlibrary.org/b/id/13290711-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Educated",
+      "author": "Tara Westover",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "memoir",
+        "inspiring",
+        "resilience"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 699,
+      "discountPercent": 18,
+      "totalRatings": 2540,
+      "totalStars": 4.7,
+      "pageCount": 334,
+      "publishedYear": 2018,
+      "description": "Raised in a survivalist family without formal schooling, Tara Westover teaches herself enough to earn a PhD from Cambridge.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8314077-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "philosophy",
+        "psychology",
+        "classic"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 20,
+      "totalRatings": 3760,
+      "totalStars": 4.8,
+      "pageCount": 165,
+      "publishedYear": 1946,
+      "description": "Psychiatrist Viktor Frankl chronicles his survival in Nazi camps and introduces logotherapy—finding meaning even in suffering.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11203708-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Shoe Dog",
+      "author": "Phil Knight",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "memoir",
+        "business",
+        "startup"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 2180,
+      "totalStars": 4.7,
+      "pageCount": 386,
+      "publishedYear": 2016,
+      "description": "Nike co-founder Phil Knight shares the candid, scrappy, and turbulent journey of turning a crazy idea into an iconic global brand.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8858487-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Zero to One",
+      "author": "Peter Thiel",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "startup",
+        "business",
+        "innovation"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 699,
+      "discountPercent": 15,
+      "totalRatings": 1870,
+      "totalStars": 4.4,
+      "pageCount": 210,
+      "publishedYear": 2014,
+      "description": "Notes on building startups that invent genuinely new technology instead of competing in crowded existing markets.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9002334-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "finance",
+        "money",
+        "mindset"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 449,
+      "discountPercent": 25,
+      "totalRatings": 4210,
+      "totalStars": 4.5,
+      "pageCount": 336,
+      "publishedYear": 1997,
+      "description": "A personal finance classic contrasting two perspectives on assets, liabilities, investing, and building financial literacy.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8315302-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "self-improvement",
+        "candid",
+        "humorous"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 3440,
+      "totalStars": 4.3,
+      "pageCount": 224,
+      "publishedYear": 2016,
+      "description": "A blunt, refreshing guide arguing that embracing our limits—and choosing what truly matters—beats relentless positivity.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8231990-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Can't Hurt Me",
+      "author": "David Goggins",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "discipline",
+        "memoir",
+        "motivation"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 699,
+      "discountPercent": 18,
+      "totalRatings": 2380,
+      "totalStars": 4.7,
+      "pageCount": 364,
+      "publishedYear": 2018,
+      "description": "Retired Navy SEAL David Goggins reveals how mental toughness helped him overcome trauma and push past perceived limits.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8305903-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "genres": [
+        "Non-Fiction",
+        "Classics"
+      ],
+      "tags": [
+        "stoicism",
+        "philosophy",
+        "timeless"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 450,
+      "discountPercent": 20,
+      "totalRatings": 2950,
+      "totalStars": 4.7,
+      "pageCount": 254,
+      "publishedYear": 180,
+      "description": "Private journals of a Roman emperor offering timeless Stoic reflections on clarity, duty, humility, and inner calm.",
+      "coverImg": "https://covers.openlibrary.org/b/id/211529-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "genres": [
+        "Non-Fiction"
+      ],
+      "tags": [
+        "mindfulness",
+        "spiritual",
+        "calm"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 18,
+      "totalRatings": 2610,
+      "totalStars": 4.5,
+      "pageCount": 236,
+      "publishedYear": 1997,
+      "description": "A practical guide to letting go of anxious rumination and anchoring your attention in the present moment.",
+      "coverImg": "https://covers.openlibrary.org/b/id/551262-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Book Lovers",
+      "author": "Emily Henry",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "banter",
+        "small town",
+        "witty"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 1460,
+      "totalStars": 4.4,
+      "pageCount": 384,
+      "publishedYear": 2022,
+      "description": "When a cutthroat literary agent escapes to a tiny town in North Carolina, she keeps colliding with a brooding book editor.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11567819-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Love Hypothesis",
+      "author": "Ali Hazelwood",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "fake dating",
+        "academic",
+        "feel-good"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 15,
+      "totalRatings": 1720,
+      "totalStars": 4.3,
+      "pageCount": 384,
+      "publishedYear": 2021,
+      "description": "A PhD candidate's improvised fake-dating experiment with a notoriously stern young professor breaks every scientific rule.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10601402-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Beach Read",
+      "author": "Emily Henry",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "summer",
+        "rivals to lovers",
+        "uplifting"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 479,
+      "discountPercent": 18,
+      "totalRatings": 1540,
+      "totalStars": 4.3,
+      "pageCount": 361,
+      "publishedYear": 2020,
+      "description": "A romance writer and a literary novelist stuck in creative ruts swap genres for one lakeside summer—with unexpected sparks.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9426296-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "People We Meet on Vacation",
+      "author": "Emily Henry",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "friends to lovers",
+        "travel",
+        "warm"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 529,
+      "discountPercent": 20,
+      "totalRatings": 1380,
+      "totalStars": 4.2,
+      "pageCount": 364,
+      "publishedYear": 2021,
+      "description": "Two opposite best friends who vacationed together every summer take one last trip to fix everything that broke between them.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10476782-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "emotional",
+        "contemporary",
+        "dramatic"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 449,
+      "discountPercent": 20,
+      "totalRatings": 3490,
+      "totalStars": 4.4,
+      "pageCount": 384,
+      "publishedYear": 2016,
+      "description": "A deeply moving contemporary romance about love, resilience, and making the hardest choices to break old cycles.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10473609-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Hating Game",
+      "author": "Sally Thorne",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "enemies to lovers",
+        "office",
+        "funny"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 459,
+      "discountPercent": 15,
+      "totalRatings": 1890,
+      "totalStars": 4.3,
+      "pageCount": 384,
+      "publishedYear": 2016,
+      "description": "Two fiercely competitive executive assistants sharing a desk battle for one promotion—until the line between hate and love blurs.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9247684-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Red, White & Royal Blue",
+      "author": "Casey McQuiston",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "witty",
+        "royal",
+        "feel-good"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 2110,
+      "totalStars": 4.5,
+      "pageCount": 421,
+      "publishedYear": 2019,
+      "description": "America's First Son falls into a secret rivalry-turned-romance with Britain's charming Prince Henry.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9171544-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Me Before You",
+      "author": "Jojo Moyes",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "emotional",
+        "tearjerker",
+        "heartfelt"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 18,
+      "totalRatings": 2740,
+      "totalStars": 4.5,
+      "pageCount": 369,
+      "publishedYear": 2012,
+      "description": "Cheerful Louisa Clark takes a caregiving job for Will Traynor, a once-adventurous man whose life changed in an instant.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14419339-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Notebook",
+      "author": "Nicholas Sparks",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "classic romance",
+        "emotional",
+        "summer"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 499,
+      "discountPercent": 15,
+      "totalRatings": 2910,
+      "totalStars": 4.4,
+      "pageCount": 214,
+      "publishedYear": 1996,
+      "description": "An enduring tale of first love and devotion spanning decades between Noah Calhoun and Allie Nelson.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7382153-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Fault in Our Stars",
+      "author": "John Green",
+      "genres": [
+        "Romance",
+        "Fiction"
+      ],
+      "tags": [
+        "young adult",
+        "moving",
+        "witty"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 429,
+      "discountPercent": 20,
+      "totalRatings": 3670,
+      "totalStars": 4.5,
+      "pageCount": 313,
+      "publishedYear": 2012,
+      "description": "Sharp, funny, and heartbreaking, Hazel and Augustus fall deeply in love after meeting at a teen cancer support group.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7418786-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Love on the Brain",
+      "author": "Ali Hazelwood",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "stem",
+        "enemies to lovers",
+        "playful"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 529,
+      "discountPercent": 18,
+      "totalRatings": 1240,
+      "totalStars": 4.1,
+      "pageCount": 368,
+      "publishedYear": 2022,
+      "description": "A brilliant neuroscientist is forced to co-lead a NASA project with her longtime academic nemesis.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15556767-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Spanish Love Deception",
+      "author": "Elena Armas",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "slow burn",
+        "fake dating",
+        "destination"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 1410,
+      "totalStars": 4.1,
+      "pageCount": 448,
+      "publishedYear": 2021,
+      "description": "Desperate for a wedding date to Spain, Catalina accepts help from the infuriatingly handsome coworker she cannot stand.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14425253-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Twisted Love",
+      "author": "Ana Huang",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "grumpy sunshine",
+        "dramatic",
+        "bingeable"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 1830,
+      "totalStars": 4.1,
+      "pageCount": 359,
+      "publishedYear": 2021,
+      "description": "Cold, driven Alex Volkov is tasked with looking after his best friend's optimistic sister—changing both of their carefully guarded lives.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12940491-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Normal People",
+      "author": "Sally Rooney",
+      "genres": [
+        "Romance",
+        "Fiction"
+      ],
+      "tags": [
+        "literary",
+        "intimate",
+        "coming of age"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 15,
+      "totalRatings": 2240,
+      "totalStars": 4.2,
+      "pageCount": 273,
+      "publishedYear": 2018,
+      "description": "Connell and Marianne circle in and out of each other's lives from Irish high school to Trinity College in Dublin.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8794265-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genres": [
+        "Classics",
+        "Romance"
+      ],
+      "tags": [
+        "classic",
+        "wit",
+        "regency"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 450,
+      "discountPercent": 20,
+      "totalRatings": 4120,
+      "totalStars": 4.8,
+      "pageCount": 432,
+      "publishedYear": 1813,
+      "description": "Sharp social satire and sparkling romance collide as Elizabeth Bennet and the proud Mr. Darcy confront first impressions.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14348537-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "justice",
+        "coming of age",
+        "timeless"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 520,
+      "discountPercent": 15,
+      "totalRatings": 3980,
+      "totalStars": 4.8,
+      "pageCount": 336,
+      "publishedYear": 1960,
+      "description": "Seen through young Scout Finch's eyes, Harper Lee's classic examines courage, empathy, and prejudice in the American South.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14351077-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "genres": [
+        "Classics",
+        "Fiction"
+      ],
+      "tags": [
+        "dystopian",
+        "political",
+        "dark"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 25,
+      "totalRatings": 4410,
+      "totalStars": 4.7,
+      "pageCount": 328,
+      "publishedYear": 1949,
+      "description": "In a totalitarian world of perpetual surveillance and rewritten history, Winston Smith dares to keep a secret diary.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9267242-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "jazz age",
+        "ambition",
+        "short"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 350,
+      "discountPercent": 20,
+      "totalRatings": 2890,
+      "totalStars": 4.3,
+      "pageCount": 180,
+      "publishedYear": 1925,
+      "description": "Glittering Long Island parties mask obsession, illusion, and longing in Fitzgerald's razor-sharp portrait of the 1920s.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10590366-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "allegory",
+        "short",
+        "political"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 249,
+      "discountPercent": 15,
+      "totalRatings": 3520,
+      "totalStars": 4.6,
+      "pageCount": 112,
+      "publishedYear": 1945,
+      "description": "A biting fairy-tale allegory in which farm animals overthrow their human master—only to watch power corrupt their revolution.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11261770-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "genres": [
+        "Classics",
+        "Fiction"
+      ],
+      "tags": [
+        "dystopian",
+        "sci-fi",
+        "thought-provoking"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 429,
+      "discountPercent": 20,
+      "totalRatings": 2340,
+      "totalStars": 4.4,
+      "pageCount": 268,
+      "publishedYear": 1932,
+      "description": "In a futuristic society engineered for effortless pleasure and conformity, one outsider dares to feel real emotion.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8231823-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Bronte",
+      "genres": [
+        "Classics",
+        "Romance"
+      ],
+      "tags": [
+        "gothic",
+        "independent",
+        "timeless"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 2610,
+      "totalStars": 4.6,
+      "pageCount": 532,
+      "publishedYear": 1847,
+      "description": "Orphaned governess Jane Eyre arrives at mysterious Thornfield Hall and fights to preserve both her integrity and her heart.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8235363-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Wuthering Heights",
+      "author": "Emily Bronte",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "gothic",
+        "passionate",
+        "stormy"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 18,
+      "totalRatings": 2190,
+      "totalStars": 4.2,
+      "pageCount": 416,
+      "publishedYear": 1847,
+      "description": "Across the windswept Yorkshire moors, Heathcliff and Catherine's fierce, destructive love haunts two generations.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12818862-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "psychological",
+        "philosophical",
+        "intense"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 2740,
+      "totalStars": 4.7,
+      "pageCount": 671,
+      "publishedYear": 1866,
+      "description": "Impoverished student Raskolnikov commits a desperate murder in St. Petersburg and descends into a psychological battle with guilt.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15183762-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "coming of age",
+        "iconic",
+        "short"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 15,
+      "totalRatings": 3080,
+      "totalStars": 4.1,
+      "pageCount": 277,
+      "publishedYear": 1951,
+      "description": "Disillusioned teenager Holden Caulfield wanders New York City over three wintry days searching for authenticity.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9273490-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "genres": [
+        "Classics",
+        "Fantasy"
+      ],
+      "tags": [
+        "gothic",
+        "sci-fi",
+        "monster"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 329,
+      "discountPercent": 20,
+      "totalRatings": 2480,
+      "totalStars": 4.4,
+      "pageCount": 280,
+      "publishedYear": 1818,
+      "description": "Ambitious scientist Victor Frankenstein breathes life into dead matter—creating a sensitive being rejected by the world.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12356249-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "genres": [
+        "Classics",
+        "Thriller"
+      ],
+      "tags": [
+        "gothic",
+        "vampire",
+        "horror"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 2120,
+      "totalStars": 4.3,
+      "pageCount": 488,
+      "publishedYear": 1897,
+      "description": "Through letters and diary entries, a group of allies races to stop the ancient Count Dracula from claiming London.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12216503-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "gothic",
+        "decadent",
+        "philosophical"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 349,
+      "discountPercent": 20,
+      "totalRatings": 2660,
+      "totalStars": 4.5,
+      "pageCount": 254,
+      "publishedYear": 1890,
+      "description": "A charming young man stays forever youthful while a hidden portrait ages and corrupts with every sin he commits.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14314858-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "genres": [
+        "Classics"
+      ],
+      "tags": [
+        "warm",
+        "family",
+        "coming of age"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 529,
+      "discountPercent": 18,
+      "totalRatings": 2410,
+      "totalStars": 4.6,
+      "pageCount": 449,
+      "publishedYear": 1868,
+      "description": "The four March sisters—Meg, Jo, Beth, and Amy—grow from childhood into womanhood with humor, ambition, and devotion.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8775559-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "magic",
+        "epic",
+        "lyrical"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 899,
+      "discountPercent": 20,
+      "totalRatings": 2630,
+      "totalStars": 4.7,
+      "pageCount": 662,
+      "publishedYear": 2007,
+      "description": "A legendary wizard living in hiding recounts his true story—from traveling troupe to a ruthless university of magic.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11480483-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Mistborn: The Final Empire",
+      "author": "Brandon Sanderson",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "heist",
+        "magic system",
+        "rebellion"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 699,
+      "discountPercent": 18,
+      "totalRatings": 2940,
+      "totalStars": 4.8,
+      "pageCount": 541,
+      "publishedYear": 2006,
+      "description": "Under an ash-choked sky ruled by an immortal tyrant, a street thief joins an audacious heist to topple an empire.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14658160-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genres": [
+        "Fantasy",
+        "Classics"
+      ],
+      "tags": [
+        "adventure",
+        "cozy",
+        "dragons"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 650,
+      "discountPercent": 15,
+      "totalRatings": 3750,
+      "totalStars": 4.8,
+      "pageCount": 310,
+      "publishedYear": 1937,
+      "description": "Home-loving Bilbo Baggins is swept out on an unexpected quest with thirteen dwarves to reclaim a dragon-guarded mountain.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14627509-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Six of Crows",
+      "author": "Leigh Bardugo",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "heist",
+        "found family",
+        "action"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 20,
+      "totalRatings": 2210,
+      "totalStars": 4.6,
+      "pageCount": 465,
+      "publishedYear": 2015,
+      "description": "Criminal prodigy Kaz Brekker assembles six dangerous outcasts for an impossible heist that could save or destroy their city.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12667417-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Piranesi",
+      "author": "Susanna Clarke",
+      "genres": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "tags": [
+        "surreal",
+        "atmospheric",
+        "wonder"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 649,
+      "discountPercent": 15,
+      "totalRatings": 1180,
+      "totalStars": 4.6,
+      "pageCount": 272,
+      "publishedYear": 2020,
+      "description": "Inside an endless house of marble halls and ocean tides, Piranesi uncovers clues revealing a forgotten world beyond.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10226290-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Way of Kings",
+      "author": "Brandon Sanderson",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "epic",
+        "worldbuilding",
+        "war"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 1299,
+      "discountPercent": 22,
+      "totalRatings": 2860,
+      "totalStars": 4.9,
+      "pageCount": 1007,
+      "publishedYear": 2010,
+      "description": "On storm-swept Roshar, a slave, a prince, and a scholar become tangled in the return of an ancient mythic war.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14658316-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "political",
+        "epic",
+        "gritty"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 799,
+      "discountPercent": 20,
+      "totalRatings": 3420,
+      "totalStars": 4.7,
+      "pageCount": 694,
+      "publishedYear": 1996,
+      "description": "Noble houses scheme for the Iron Throne across Westeros while an ancient threat awakens beyond the icy Wall.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9269962-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "magic",
+        "boarding school",
+        "beloved"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 699,
+      "discountPercent": 20,
+      "totalRatings": 5120,
+      "totalStars": 4.9,
+      "pageCount": 309,
+      "publishedYear": 1997,
+      "description": "On his eleventh birthday, Harry Potter discovers he is a wizard and boards the train to Hogwarts School of Witchcraft.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15155833-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Fellowship of the Ring",
+      "author": "J.R.R. Tolkien",
+      "genres": [
+        "Fantasy",
+        "Classics"
+      ],
+      "tags": [
+        "epic",
+        "quest",
+        "friendship"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 15,
+      "totalRatings": 3890,
+      "totalStars": 4.8,
+      "pageCount": 423,
+      "publishedYear": 1954,
+      "description": "Frodo Baggins inherits the One Ring and sets out with a fellowship to prevent Middle-earth from falling into shadow.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14627060-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Circe",
+      "author": "Madeline Miller",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "mythology",
+        "lyrical",
+        "powerful"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 20,
+      "totalRatings": 2140,
+      "totalStars": 4.6,
+      "pageCount": 393,
+      "publishedYear": 2018,
+      "description": "Banished to a remote island, the mythic witch Circe hones her craft and crosses paths with Odysseus, Daedalus, and the gods.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8739376-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Song of Achilles",
+      "author": "Madeline Miller",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "tags": [
+        "mythology",
+        "emotional",
+        "epic"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 2650,
+      "totalStars": 4.7,
+      "pageCount": 378,
+      "publishedYear": 2011,
+      "description": "A breathtaking retelling of the Trojan War seen through the eyes of Patroclus and his fierce bond with Achilles.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7098465-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "American Gods",
+      "author": "Neil Gaiman",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "mythology",
+        "road trip",
+        "dark"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 649,
+      "discountPercent": 18,
+      "totalRatings": 1970,
+      "totalStars": 4.4,
+      "pageCount": 591,
+      "publishedYear": 2001,
+      "description": "Released from prison, Shadow Moon is pulled into a simmering war between fading old gods and ruthless modern deities.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8494659-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Ocean at the End of the Lane",
+      "author": "Neil Gaiman",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "short",
+        "eerie",
+        "nostalgic"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 549,
+      "discountPercent": 15,
+      "totalRatings": 1680,
+      "totalStars": 4.4,
+      "pageCount": 181,
+      "publishedYear": 2013,
+      "description": "A middle-aged man returns to his childhood lane and unlocks memories of the dark magic that once threatened his family.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7258156-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The House in the Cerulean Sea",
+      "author": "TJ Klune",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "cozy",
+        "found family",
+        "uplifting"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 20,
+      "totalRatings": 1910,
+      "totalStars": 4.7,
+      "pageCount": 396,
+      "publishedYear": 2020,
+      "description": "A by-the-book caseworker inspects a seaside orphanage for six magical children—and discovers the home he never knew he wanted.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9312772-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "cozy mystery",
+        "witty",
+        "small town"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 20,
+      "totalRatings": 1640,
+      "totalStars": 4.4,
+      "pageCount": 382,
+      "publishedYear": 2020,
+      "description": "Four sharp retirees meet weekly to solve cold cases—until a real murder occurs right outside their peaceful village.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10201431-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "genres": [
+        "Mystery",
+        "Classics"
+      ],
+      "tags": [
+        "locked room",
+        "whodunit",
+        "suspense"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 15,
+      "totalRatings": 3290,
+      "totalStars": 4.7,
+      "pageCount": 272,
+      "publishedYear": 1939,
+      "description": "Ten strangers are invited to a secluded island mansion off Devon, where buried secrets turn deadly one by one.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11172296-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "winter",
+        "train",
+        "detective"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 379,
+      "discountPercent": 15,
+      "totalRatings": 2780,
+      "totalStars": 4.6,
+      "pageCount": 256,
+      "publishedYear": 1934,
+      "description": "When a snowdrift halts a luxury express train overnight, detective Hercule Poirot investigates a murder among twelve suspects.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11100465-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Shadow of the Wind",
+      "author": "Carlos Ruiz Zafon",
+      "genres": [
+        "Mystery",
+        "Fiction"
+      ],
+      "tags": [
+        "atmospheric",
+        "gothic",
+        "books about books"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 749,
+      "discountPercent": 20,
+      "totalRatings": 1810,
+      "totalStars": 4.6,
+      "pageCount": 487,
+      "publishedYear": 2001,
+      "description": "In 1945 Barcelona, a boy picks a rare book from the Cemetery of Forgotten Books—sparking a decades-old mystery.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10107644-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Murder of Roger Ackroyd",
+      "author": "Agatha Christie",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "twist ending",
+        "classic",
+        "detective"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 18,
+      "totalRatings": 2190,
+      "totalStars": 4.6,
+      "pageCount": 288,
+      "publishedYear": 1926,
+      "description": "Hercule Poirot comes out of retirement in a quiet English village to solve a shocking murder with one of mystery's finest twists.",
+      "coverImg": "https://covers.openlibrary.org/b/id/13151356-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "genres": [
+        "Mystery",
+        "Classics"
+      ],
+      "tags": [
+        "sherlock",
+        "gothic",
+        "foggy"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 429,
+      "discountPercent": 20,
+      "totalRatings": 2470,
+      "totalStars": 4.6,
+      "pageCount": 256,
+      "publishedYear": 1902,
+      "description": "Sherlock Holmes and Dr. Watson investigate a cursed phantom hound stalking the heir of a misty Dartmoor estate.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8063264-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Secret History",
+      "author": "Donna Tartt",
+      "genres": [
+        "Mystery",
+        "Fiction"
+      ],
+      "tags": [
+        "dark academia",
+        "literary",
+        "obsessive"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 699,
+      "discountPercent": 20,
+      "totalRatings": 2350,
+      "totalStars": 4.5,
+      "pageCount": 559,
+      "publishedYear": 1992,
+      "description": "An insular group of classics students at a Vermont college crosses a moral boundary that binds them in paranoia and guilt.",
+      "coverImg": "https://covers.openlibrary.org/b/id/744854-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Guest List",
+      "author": "Lucy Foley",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "tags": [
+        "island",
+        "wedding",
+        "whodunit"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 529,
+      "discountPercent": 20,
+      "totalRatings": 1690,
+      "totalStars": 4.2,
+      "pageCount": 320,
+      "publishedYear": 2020,
+      "description": "On a windswept Irish island, a glamorous wedding turns lethal as resentment among the guests boils over in a storm.",
+      "coverImg": "https://covers.openlibrary.org/b/id/10096112-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "In the Woods",
+      "author": "Tana French",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "atmospheric",
+        "irish",
+        "psychological"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 15,
+      "totalRatings": 1520,
+      "totalStars": 4.2,
+      "pageCount": 429,
+      "publishedYear": 2007,
+      "description": "Detective Rob Ryan investigates a child's murder in the very Dublin woods where his own friends vanished twenty years earlier.",
+      "coverImg": "https://covers.openlibrary.org/b/id/1474730-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Devotion of Suspect X",
+      "author": "Keigo Higashino",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "clever",
+        "japanese",
+        "cat and mouse"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 18,
+      "totalRatings": 1760,
+      "totalStars": 4.6,
+      "pageCount": 304,
+      "publishedYear": 2005,
+      "description": "A genius math teacher crafts an airtight alibi to protect his neighbor—sparking a brilliant duel with a physics professor.",
+      "coverImg": "https://covers.openlibrary.org/b/id/6677764-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Death on the Nile",
+      "author": "Agatha Christie",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "travel",
+        "luxury",
+        "detective"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 399,
+      "discountPercent": 15,
+      "totalRatings": 2080,
+      "totalStars": 4.5,
+      "pageCount": 288,
+      "publishedYear": 1937,
+      "description": "A tranquil cruise down the Nile is shattered when a wealthy heiress is shot aboard the steamer under Poirot's watch.",
+      "coverImg": "https://covers.openlibrary.org/b/id/14066646-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Name of the Rose",
+      "author": "Umberto Eco",
+      "genres": [
+        "Mystery",
+        "Classics"
+      ],
+      "tags": [
+        "medieval",
+        "intellectual",
+        "monastery"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 799,
+      "discountPercent": 20,
+      "totalRatings": 1410,
+      "totalStars": 4.4,
+      "pageCount": 536,
+      "publishedYear": 1980,
+      "description": "In 1327, a sharp-eyed Franciscan friar investigates a string of eerie deaths inside an Italian abbey's forbidden library.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15023290-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Big Little Lies",
+      "author": "Liane Moriarty",
+      "genres": [
+        "Mystery",
+        "Fiction"
+      ],
+      "tags": [
+        "domestic",
+        "humorous",
+        "secrets"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 529,
+      "discountPercent": 20,
+      "totalRatings": 2240,
+      "totalStars": 4.4,
+      "pageCount": 460,
+      "publishedYear": 2014,
+      "description": "Behind flawless coastal homes, three mothers harbor secrets that erupt fatally at their children's school trivia night.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7352410-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "tags": [
+        "noir",
+        "hacker",
+        "gripping"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 599,
+      "discountPercent": 22,
+      "totalRatings": 3180,
+      "totalStars": 4.5,
+      "pageCount": 465,
+      "publishedYear": 2005,
+      "description": "A disgraced journalist and brilliant hacker Lisbeth Salander unravel a forty-year-old disappearance on a Swedish island.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15479019-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "twist ending",
+        "psychological",
+        "fast-paced"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 3560,
+      "totalStars": 4.5,
+      "pageCount": 336,
+      "publishedYear": 2019,
+      "description": "A famous painter shoots her husband and stops speaking entirely. One psychotherapist becomes obsessed with uncovering why.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9407338-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "tags": [
+        "dark",
+        "twisty",
+        "psychological"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 18,
+      "totalRatings": 3120,
+      "totalStars": 4.4,
+      "pageCount": 432,
+      "publishedYear": 2012,
+      "description": "On their fifth anniversary, Amy Dunne vanishes—and every clue in the house begins pointing straight toward her husband.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8368314-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "fast-paced",
+        "codes",
+        "adventure"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 25,
+      "totalRatings": 4050,
+      "totalStars": 4.3,
+      "pageCount": 489,
+      "publishedYear": 2003,
+      "description": "A murder inside the Louvre ignites a breathless nocturnal chase across Paris filled with hidden ciphers and ancient secrets.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9255229-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Girl on the Train",
+      "author": "Paula Hawkins",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "unreliable narrator",
+        "suspense",
+        "domestic"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 449,
+      "discountPercent": 15,
+      "totalRatings": 2340,
+      "totalStars": 4.1,
+      "pageCount": 336,
+      "publishedYear": 2015,
+      "description": "Every day Rachel watches the same couple from her commuter train—until she witnesses something shocking.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7350360-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Angels & Demons",
+      "author": "Dan Brown",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "fast-paced",
+        "conspiracy",
+        "action"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 529,
+      "discountPercent": 20,
+      "totalRatings": 2870,
+      "totalStars": 4.4,
+      "pageCount": 616,
+      "publishedYear": 2000,
+      "description": "Robert Langdon races through Rome to stop a resurgent secret brotherhood from destroying Vatican City.",
+      "coverImg": "https://covers.openlibrary.org/b/id/11408459-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Shutter Island",
+      "author": "Dennis Lehane",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "mind-bending",
+        "isolated",
+        "twist"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 479,
+      "discountPercent": 18,
+      "totalRatings": 2190,
+      "totalStars": 4.5,
+      "pageCount": 369,
+      "publishedYear": 2003,
+      "description": "Two U.S. Marshals arrive at a storm-cut hospital for the criminally insane—where nothing and no one is what it seems.",
+      "coverImg": "https://covers.openlibrary.org/b/id/28990-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Sharp Objects",
+      "author": "Gillian Flynn",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "dark",
+        "southern gothic",
+        "intense"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 459,
+      "discountPercent": 15,
+      "totalRatings": 1840,
+      "totalStars": 4.2,
+      "pageCount": 254,
+      "publishedYear": 2006,
+      "description": "Reporter Camille Preaker returns to her hometown to cover two murders—and confront the haunting demons of her own family.",
+      "coverImg": "https://covers.openlibrary.org/b/id/167973-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Woman in the Window",
+      "author": "A.J. Finn",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "hitchcockian",
+        "unreliable narrator",
+        "suspense"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 1930,
+      "totalStars": 4.1,
+      "pageCount": 427,
+      "publishedYear": 2018,
+      "description": "Agoraphobic Anna Fox watches neighbors from her New York window until one evening she sees something she shouldn't.",
+      "coverImg": "https://covers.openlibrary.org/b/id/12544478-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Behind Closed Doors",
+      "author": "B.A. Paris",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "bingeable",
+        "domestic",
+        "chilling"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 449,
+      "discountPercent": 20,
+      "totalRatings": 1680,
+      "totalStars": 4.2,
+      "pageCount": 293,
+      "publishedYear": 2016,
+      "description": "Jack and Grace seem like the perfect couple to everyone outside—but behind closed doors, a terrifying reality unfolds.",
+      "coverImg": "https://covers.openlibrary.org/b/id/9802299-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Verity",
+      "author": "Colleen Hoover",
+      "genres": [
+        "Thriller",
+        "Romance"
+      ],
+      "tags": [
+        "dark",
+        "page-turner",
+        "twist"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 20,
+      "totalRatings": 2840,
+      "totalStars": 4.4,
+      "pageCount": 314,
+      "publishedYear": 2018,
+      "description": "Hired to finish a bestselling author's series, Lowen discovers a chilling secret manuscript hidden inside the house.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8747160-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "The Housemaid",
+      "author": "Freida McFadden",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "twist ending",
+        "bingeable",
+        "fast-paced"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 479,
+      "discountPercent": 20,
+      "totalRatings": 2410,
+      "totalStars": 4.4,
+      "pageCount": 336,
+      "publishedYear": 2022,
+      "description": "Millie takes a live-in job at a gleaming mansion—only to learn the family's rules hide something far more sinister.",
+      "coverImg": "https://covers.openlibrary.org/b/id/15105883-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Dark Matter",
+      "author": "Blake Crouch",
+      "genres": [
+        "Thriller",
+        "Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "multiverse",
+        "fast-paced"
+      ],
+      "bookType": "Hardcover",
+      "originalPrice": 649,
+      "discountPercent": 20,
+      "totalRatings": 2590,
+      "totalStars": 4.6,
+      "pageCount": 342,
+      "publishedYear": 2016,
+      "description": "Abducted one night, physicist Jason Dessen wakes up in a parallel life where his family no longer exists—and must fight back.",
+      "coverImg": "https://covers.openlibrary.org/b/id/7436634-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "Recursion",
+      "author": "Blake Crouch",
+      "genres": [
+        "Thriller",
+        "Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "time travel",
+        "mind-bending"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 549,
+      "discountPercent": 18,
+      "totalRatings": 1760,
+      "totalStars": 4.5,
+      "pageCount": 329,
+      "publishedYear": 2019,
+      "description": "A detective and neuroscientist race against a bizarre phenomenon infecting people with vivid memories of lives they never lived.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8748478-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    },
+    {
+      "title": "No Exit",
+      "author": "Taylor Adams",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "winter",
+        "survival",
+        "edge of seat"
+      ],
+      "bookType": "Paperback",
+      "originalPrice": 499,
+      "discountPercent": 15,
+      "totalRatings": 1490,
+      "totalStars": 4.3,
+      "pageCount": 278,
+      "publishedYear": 2018,
+      "description": "Stranded in a Colorado blizzard with four strangers, a college student spots a kidnapped child locked in a parked van.",
+      "coverImg": "https://covers.openlibrary.org/b/id/8797345-L.jpg?default=false",
+      "coverSource": "openlibrary-id"
+    }
+  ]
+}
