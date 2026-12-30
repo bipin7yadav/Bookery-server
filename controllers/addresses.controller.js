@@ -37,7 +37,7 @@ const postItemToAddressHandler = async (req, res) => {
 		);
 		return res.status(201).json({ address: updatedUserAddress.address });
 	} catch (error) {
-		return res.status(500).catch({
+		return res.status(500).json({
 			message: "Could not post item to address. Please try again later.",
 		});
 	}
@@ -62,7 +62,7 @@ const deleteItemInAddressHandler = async (req, res) => {
 		);
 		return res.status(200).json({ address: updatedUserAddress.address });
 	} catch (error) {
-		return res.status(500).catch({
+		return res.status(500).json({
 			message:
 				"Could not delete item from address. Please try again later.",
 		});
@@ -89,7 +89,7 @@ const updateItemInAddressHandler = async (req, res) => {
 		);
 		return res.status(200).json({ address: updatedUserAddress.address });
 	} catch (error) {
-		return res.status(500).catch({
+		return res.status(500).json({
 			message: "Could not update given address. Please try again later.",
 		});
 	}

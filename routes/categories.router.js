@@ -1,5 +1,7 @@
 const express = require("express");
 const router = express.Router();
+const verifyAuth = require("../middlewares/verifyAuth");
+const isAdmin = require("../middlewares/isAdmin");
 const {
 	getAllCategoriesHandler,
 	getCategoryHandler,
@@ -9,7 +11,7 @@ const {
 router
 	.route("/")
 	.get(getAllCategoriesHandler)
-	.post(postCategoryHandler);
+	.post(verifyAuth, isAdmin, postCategoryHandler);
 
 router.get("/:categoryId", getCategoryHandler);
 

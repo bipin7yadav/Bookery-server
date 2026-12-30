@@ -6,7 +6,7 @@ const getAllOrdersHandler = async (req, res) => {
 		const user = await User.findById(userId);
 		return res.status(200).json({ orders: user.orders });
 	} catch (error) {
-		return res.status(500).catch({
+		return res.status(500).json({
 			message: "Could not fetch user orders. Please try again later.",
 		});
 	}
@@ -36,8 +36,8 @@ const postItemToOrdersHandler = async (req, res) => {
 		);
 		return res.status(201).json({ orders: updatedUserOrders.orders });
 	} catch (error) {
-		return res.status(500).catch({
-			message: "Could not post item to address. Please try again later.",
+		return res.status(500).json({
+			message: "Could not post order. Please try again later.",
 		});
 	}
 };

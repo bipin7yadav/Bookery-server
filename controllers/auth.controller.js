@@ -2,14 +2,42 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
 const User = require("../models/user.model");
+const { getJwtSecret } = require("../config/env");
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const buildAuthResponse = (user, token) => ({
+	token,
+	_id: user._id,
+	firstName: user.firstName,
+	lastName: user.lastName,
+	email: user.email,
+	role: user.role || "user",
+	cart: user.cart,
+	orders: user.orders,
+	address: user.address,
+	wishlist: user.wishlist,
+});
+
+const extractPayload = (body) => (body && body.data ? body.data : body || {});
 
 const signupHandler = async (req, res) => {
-	const { data } = req.body;
+	const data = extractPayload(req.body);
+	const firstName = typeof data.firstName === "string" ? data.firstName.trim() : "";
+	const lastName = typeof data.lastName === "string" ? data.lastName.trim() : "";
+	const email = typeof data.email === "string" ? data.email.trim().toLowerCase() : "";
+	const password = typeof data.password === "string" ? data.password : "";
+
+	if (!firstName || !lastName || !EMAIL_REGEX.test(email) || password.length < 6) {
+		return res.status(400).json({
+			message:
+				"Please provide valid firstName, lastName, email, and a password of at least 6 characters.",
+		});
+	}
 
 	let existingUser;
-
 	try {
-		existingUser = await User.findOne({ email: data.email });
+		existingUser = await User.findOne({ email });
 	} catch (error) {
 		return res
 			.status(500)
@@ -24,7 +52,7 @@ const signupHandler = async (req, res) => {
 
 	let hashedPassword;
 	try {
-		hashedPassword = await bcrypt.hash(data.password, 12);
+		hashedPassword = await bcrypt.hash(password, 12);
 	} catch (error) {
 		return res
 			.status(500)
@@ -32,8 +60,11 @@ const signupHandler = async (req, res) => {
 	}
 
 	const createdUser = new User({
-		...data,
+		firstName,
+		lastName,
+		email,
 		password: hashedPassword,
+		role: "user",
 		cart: [],
 		orders: [],
 		address: [],
@@ -43,6 +74,11 @@ const signupHandler = async (req, res) => {
 	try {
 		await createdUser.save();
 	} catch (error) {
+		if (error?.code === 11000) {
+			return res.status(409).json({
+				message: "User already exists with the same email address.",
+			});
+		}
 		return res
 			.status(500)
 			.json({ message: "Signup failed. Please try again later." });
@@ -52,34 +88,32 @@ const signupHandler = async (req, res) => {
 		{
 			userId: createdUser._id,
 			email: createdUser.email,
+			role: createdUser.role,
 		},
-		process.env.SECRET_KEY,
+		getJwtSecret(),
 		{ expiresIn: "24h" }
 	);
 
-	res.status(201).json({
+	return res.status(201).json({
 		message: "Signup successful",
-		user: {
-			token,
-			_id: createdUser._id,
-			firstName: createdUser.firstName,
-			lastName: createdUser.lastName,
-			email: createdUser.email,
-			cart: createdUser.cart,
-			orders: createdUser.orders,
-			address: createdUser.address,
-			wishlist: createdUser.wishlist,
-		},
+		user: buildAuthResponse(createdUser, token),
 	});
 };
 
 const loginHandler = async (req, res) => {
-	const { data } = req.body;
+	const data = extractPayload(req.body);
+	const email = typeof data.email === "string" ? data.email.trim().toLowerCase() : "";
+	const password = typeof data.password === "string" ? data.password : "";
+
+	if (!email || !password) {
+		return res.status(400).json({
+			message: "Email and password are required.",
+		});
+	}
 
 	let existingUser;
-
 	try {
-		existingUser = await User.findOne({ email: data.email });
+		existingUser = await User.findOne({ email });
 	} catch (error) {
 		return res
 			.status(500)
@@ -94,10 +128,7 @@ const loginHandler = async (req, res) => {
 
 	let isValidPassword = false;
 	try {
-		isValidPassword = await bcrypt.compare(
-			data.password,
-			existingUser.password
-		);
+		isValidPassword = await bcrypt.compare(password, existingUser.password);
 	} catch (error) {
 		return res
 			.status(500)
@@ -114,24 +145,15 @@ const loginHandler = async (req, res) => {
 		{
 			userId: existingUser._id,
 			email: existingUser.email,
+			role: existingUser.role || "user",
 		},
-		process.env.SECRET_KEY,
+		getJwtSecret(),
 		{ expiresIn: "24h" }
 	);
 
-	res.status(200).json({
+	return res.status(200).json({
 		message: "Login successful.",
-		user: {
-			token,
-			_id: existingUser._id,
-			firstName: existingUser.firstName,
-			lastName: existingUser.lastName,
-			email: existingUser.email,
-			cart: existingUser.cart,
-			orders: existingUser.orders,
-			address: existingUser.address,
-			wishlist: existingUser.wishlist,
-		},
+		user: buildAuthResponse(existingUser, token),
 	});
 };
 

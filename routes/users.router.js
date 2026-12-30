@@ -26,12 +26,16 @@ const {
 	postItemToOrdersHandler,
 } = require("../controllers/orders.controller");
 
-router.route("/cart").get(getAllCartItemsHandler).post(postItemToCartHandler);
+router
+	.route("/cart")
+	.get(getAllCartItemsHandler)
+	.post(postItemToCartHandler)
+	.delete(clearCartItemsHandler);
+router.route("/cart/clear").get(clearCartItemsHandler);
 router
 	.route("/cart/:productId")
 	.post(updateItemInCartHandler)
 	.delete(deleteItemInCartHandler);
-router.route("/cart/clear").get(clearCartItemsHandler);
 
 router
 	.route("/wishlist")

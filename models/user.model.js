@@ -263,7 +263,11 @@ const OrderSchema = new mongoose.Schema(
 		},
 		SelectedCoupon: {
 			type: SelectedCouponSchema,
-			required: true,
+			required: false,
+		},
+		selectedCoupon: {
+			type: mongoose.Schema.Types.Mixed,
+			required: false,
 		},
 		address: {
 			type: AddressSchema,
@@ -292,6 +296,14 @@ const UserSchema = new mongoose.Schema(
 		email: {
 			type: String,
 			required: true,
+			unique: true,
+			lowercase: true,
+			trim: true,
+		},
+		role: {
+			type: String,
+			enum: ["user", "admin"],
+			default: "user",
 		},
 		password: {
 			type: String,

@@ -1,25 +1,76 @@
 const express = require("express");
 require("dotenv").config();
-const bodyParser = require("body-parser");
 const cors = require("cors");
-const routes = require("./routes");
+const helmet = require("helmet");
+const rateLimit = require("express-rate-limit");
 const mongoose = require("mongoose");
+const routes = require("./routes");
+const { validateEnv } = require("./config/env");
+
+validateEnv();
 
 const app = express();
 const port = process.env.PORT || 5000;
 const mongoURL = process.env.MONGO_URL;
 
-if (!process.env.JWT_SECRET) {
-	console.error("FATAL ERROR: JWT_SECRET is not defined in .env file");
-	process.exit(1);
-}
+const allowedOrigins = (process.env.CLIENT_URL || "")
+	.split(",")
+	.map((origin) => origin.trim())
+	.filter(Boolean);
 
-app.use(bodyParser.json());
-app.use(cors());
+app.use(helmet());
+app.use(
+	cors({
+		origin: allowedOrigins.length
+			? (origin, callback) => {
+					if (!origin || allowedOrigins.includes(origin)) {
+						return callback(null, true);
+					}
+					return callback(new Error("Not allowed by CORS"));
+			  }
+			: true,
+		credentials: true,
+	})
+);
+app.use(express.json({ limit: "1mb" }));
+
+const authLimiter = rateLimit({
+	windowMs: 15 * 60 * 1000,
+	max: 50,
+	standardHeaders: true,
+	legacyHeaders: false,
+	message: { message: "Too many authentication attempts. Please try again later." },
+});
+
+const aiLimiter = rateLimit({
+	windowMs: 60 * 1000,
+	max: 30,
+	standardHeaders: true,
+	legacyHeaders: false,
+	message: { message: "Too many AI requests. Please slow down and try again." },
+});
+
+app.use("/api/auth", authLimiter);
+app.use("/api/ai", aiLimiter);
 app.use("/api", routes);
 
 app.get("/", (req, res) => {
-	res.send("Hello World!");
+	res.json({ status: "ok", service: "bookery-server" });
+});
+
+app.use((req, res) => {
+	res.status(404).json({ message: `Route not found: ${req.method} ${req.originalUrl}` });
+});
+
+// eslint-disable-next-line no-unused-vars
+app.use((err, req, res, next) => {
+	if (err?.type === "entity.parse.failed") {
+		return res.status(400).json({ message: "Invalid JSON payload." });
+	}
+	console.error("Unhandled server error:", err.message);
+	return res.status(err.status || 500).json({
+		message: err.message || "Internal server error.",
+	});
 });
 
 mongoose
@@ -32,4 +83,5 @@ mongoose
 	})
 	.catch((error) => {
 		console.log("Connection Failed!", error);
+		process.exit(1);
 	});

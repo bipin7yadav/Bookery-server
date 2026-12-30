@@ -77,6 +77,27 @@ const ProductSchema = new mongoose.Schema(
 			type: Number,
 			required: true,
 		},
+		tags: {
+			type: [String],
+			default: [],
+		},
+		pageCount: {
+			type: Number,
+		},
+		publishedYear: {
+			type: Number,
+		},
+		embedding: {
+			type: [Number],
+			default: undefined,
+			select: false,
+		},
+		aiInsights: {
+			summary: String,
+			bestFor: [String],
+			themes: [String],
+			generatedAt: Date,
+		},
 	},
 	{
 		timestamps: true,
